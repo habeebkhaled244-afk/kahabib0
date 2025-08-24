@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>هول إن ون</title>
+    <style>
+        /* التصميم العام */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to bottom right, #1a1a1a, #6b6b6b);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .header {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 90%;
+            max-width: 1200px;
+            gap: 20px; /* مسافة بين العناصر */
+        }
+
+        .logo {
+            width: 100%;
+            max-width: 300px;
+        }
+
+        .container {
+            background: #5C5858;
+            border-radius: 20px;
+            box-shadow: 0 5px 10px rgba(255, 255, 255, 0.973);
+            padding: 20px;
+            width: 100%;
+            max-width: 400px;
+            text-align: center;
+        }
+
+        .jvodf h2 {
+            color: #ffffff;
+            margin-bottom: 20px;
+        }
+
+        .login-container {
+            padding: 20px;
+        }
+
+        .login-container h2 {
+            color: #ffffff;
+            margin-bottom: 20px;
+        }
+
+        .login-container input {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        .btn button {
+            background-color: #a0a0a0;
+            border-radius: 50px;
+            padding: 10px 20px;
+            color: #ffffff;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+            width: 100%;
+        }
+
+        .btn button:hover {
+            background-color: #797979;
+        }
+
+        /* التصميم المتجاوب */
+        @media (max-width: 768px) {
+            .header {
+                flex-direction: column; /* تغيير اتجاه العناصر إلى عمودي */
+                align-items: center;
+            }
+
+            .logo {
+                margin-bottom: 20px;
+                max-width: 200px;
+            }
+
+            .container {
+                padding: 15px;
+            }
+
+            .login-container input {
+                padding: 8px;
+                font-size: 14px;
+            }
+
+            .btn button {
+                padding: 8px 15px;
+                font-size: 14px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .logo {
+                max-width: 150px;
+            }
+
+            .container {
+                padding: 10px;
+            }
+
+            .login-container input {
+                padding: 6px;
+                font-size: 12px;
+            }
+
+            .btn button {
+                padding: 6px 10px;
+                font-size: 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        
+        
+        <video class="logo" autoplay muted loop>
+            <source src="ppp.mp4" type="video/mp4">           
+        </video>
+
+        
+        
+        <div class="container">
+            <div class="jvodf">
+                <h2>مرحبا بكم في الموقع</h2>
+            </div>
+            <div class="login-container">
+                <h2>👇تسجيل الدخول من هنا👇</h2>
+                <form id="loginForm">
+                    <input type="text" placeholder="اسم المستخدم" required>
+                    <input type="text" placeholder="ادخل رقم الهاتف" required>
+                    <input type="text" placeholder="ادخل البريد الإلكتروني" required>
+                    <div class="btn">
+                        <button type="submit">دخول</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('loginForm').addEventListener('submit', function(event) {
+            event.preventDefault(); // منع إعادة تحميل الصفحة
+            window.location.href = "Home.html.html"; // الانتقال إلى صفحة أخرى
+        });
+    </script>
+</body>
+</html>
+

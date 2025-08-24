@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>هول ان ون</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #5C5858;
+            color: #000000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+
+        }
+        body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(to bottom right, #1a1a1a, #6b6b6b);
+}
+        .container {
+            background: #5C5858;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+            max-width: 400px;
+            width: 100%;
+        }
+        label {
+            font-weight: bold;
+            display: block;
+            margin-top: 10px;
+        }
+        input, button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #ffffff;
+            border-radius: 5px;
+            text-align: center;
+        }
+        button {
+            background-color: #5C5858;
+            color: #000000;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        button:hover {
+            background-color: rgb(255, 255, 255);
+            color: #000000;
+        }
+        .confirmation {
+            margin-top: 20px;
+            padding: 15px;
+            background: rgb(255, 255, 255);
+            border: 1px solid #ffffff;
+            color: #000000;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+        .header-links a {
+
+color: #000000;
+padding: 5px 15px;
+text-decoration: none;
+border-radius: 15px;
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>تأكيد الحجز</h2>
+        <label for="date">اختر التاريخ:</label>
+        <input type="date" id="date">
+
+        <label for="time">اختر الساعة:</label>
+        <input type="time" id="time">
+        <input type="text" placeholder="اسم المستخدم" required>
+        <input type="text" placeholder="ادخل رقم الهاتف" required>
+        <input type="text" placeholder="ادخل البريد الكتروني " required>
+        <button onclick="confirmBooking()">تأكيد الحجز</button>
+<div class="header-links">
+        <a  href="Home.html.html">ارجوع لصفحة رائيسية </a>
+</div>
+        <div id="confirmation" class="confirmation" style="display: none;"></div>
+    </div>
+    <script>
+        document.getElementById('loginForm').addEventListener('submit', function(event) {
+          event.preventDefault(); // منع إعادة تحميل الصفحة
+        });
+      </script>
+    <script>
+        function confirmBooking() {
+            var date = document.getElementById("date").value;
+            var time = document.getElementById("time").value;
+            var confirmationDiv = document.getElementById("confirmation");
+            
+            if (date && time) {
+                confirmationDiv.style.display = "block";
+                confirmationDiv.innerHTML = "تم تأكيد الحجز في " + date + " الساعة " + time;
+            } else {
+                alert("يرجى اختيار التاريخ والوقت قبل التأكيد");
+            }
+        }
+    </script>
+</body>
+</html>

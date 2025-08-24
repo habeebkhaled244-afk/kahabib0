@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>هول إن ون</title>
+    <style>
+        /* التصميم العام */
+        body {
+            margin: 0;
+            font-size: 12px;
+            font-family: Arial, sans-serif;
+            color: #000000;
+        }
+
+        .header {
+            background-color: #5C5858;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 20px;
+        }
+
+        .logo {
+            width: 160px;
+            /* إضافة حواف دائرية للفيديو الأول */
+            border-radius: 20px;
+        }
+
+        .btn {
+            background-color: #a0a0a0;
+            border-radius: 15px;
+            padding: 5px 15px;
+            color: #000000;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: #777777;
+        }
+
+        .header-links a {
+            color: #000000;
+            padding: 5px 15px;
+            text-decoration: none;
+            border-radius: 15px;
+        }
+
+        .header-links a:hover {
+            background-color: #ffffff;
+        }
+
+        .landing-page {
+            background-color: #5C5858;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 20px;
+            color: #ffffff;
+            border-radius: 0 0 50px 50px;
+        }
+
+        .landing-page-left-section {
+            width: 100%;
+            max-width: 450px;
+        }
+
+        .landing-page-search input {
+            border-radius: 50px;
+            border: none;
+            outline: none;
+            height: 30px;
+            padding: 0 10px;
+            width: 100%;
+        }
+
+        .landing-page-search button {
+            height: 30px;
+            margin-top: 10px;
+        }
+
+        .landing-page-image-container img {
+            border-radius: 30px;
+            width: 100%;
+            max-width: 250px;
+        }
+        
+        /* إضافة كلاس خاص للفيديو الثاني لضبط الحواف الدائرية */
+        .landing-page-video {
+            border-radius: 30px;
+            width: 100%;
+            max-width: 250px;
+        }
+
+        .Trending-container, .Trending-container1 {
+            padding: 25px 20px;
+        }
+
+        .trendinngHeader, .trendinngHeader1 {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .trendinngHeader h1, .trendinngHeader1 h1 {
+            margin-top: 0;
+        }
+
+        .card-info, .card1-info {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 5px 15px;
+        }
+
+        .card-info img, .card1-info img {
+            width: 80px;
+            border-radius: 20px;
+        }
+
+        .trending-card, .trending-card1 {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card, .card1 {
+            width: 100%;
+            max-width: 230px;
+            background-color: #eeeeee;
+            border-radius: 20px;
+        }
+
+        .card .thumb, .card1 .thumb1 {
+            width: 100%;
+            border-radius: 20px 20px 0 0;
+        }
+
+        .landing-page2, .landing-page3 {
+            background-color: #5C5858;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 20px;
+            color: #000000;
+            border-radius: 50px;
+        }
+        
+        /* التصميم المتجاوب باستخدام @media */
+        @media (max-width: 768px) {
+            /* للأجهزة اللوحية (عرض أقل من 768 بكسل) */
+            .header {
+                padding: 10px 15px;
+            }
+
+            .logo {
+                width: 120px;
+            }
+
+            .landing-page {
+                flex-direction: column;
+                padding: 20px;
+            }
+
+            .landing-page-left-section {
+                width: 100%;
+                text-align: center;
+            }
+
+            .landing-page-image-container img {
+                margin-top: 20px;
+            }
+
+            .landing-page-video {
+                margin-top: 20px;
+            }
+
+            .trending-card, .trending-card1 {
+                justify-content: center;
+            }
+
+            .card, .card1 {
+                width: 45%;
+            }
+        }
+
+        @media (max-width: 480px) {
+            /* للهواتف المحمولة (عرض أقل من 480 بكسل) */
+            .header {
+                padding: 10px;
+            }
+
+            .logo {
+                width: 100px;
+            }
+
+            .btn {
+                padding: 5px 10px;
+            }
+
+            .header-links a {
+                padding: 5px 10px;
+            }
+
+            .landing-page {
+                padding: 15px;
+            }
+
+            .landing-page-left-section {
+                width: 100%;
+                text-align: center;
+            }
+
+            .landing-page-image-container img {
+                width: 80%;
+            }
+            
+            .landing-page-video {
+                width: 80%;
+            }
+
+            .trending-card, .trending-card1 {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .card, .card1 {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <video class="logo" autoplay muted loop>
+            <source src="ppp.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="header-links">
+            <a href="Home.html.html">الصفحة الرئيسية</a>
+            <a href="reservation2.html">المرافق الإقامة2</a>
+            <a href="Sign-in.html.html">تسجيل دخول</a>
+            <button class="btn" id="increaseFontSize">تكبير الخط</button>
+            <button class="btn" id="decreaseFontSize">تصغير الخط</button>
+        </div>
+    </div>
+    <div class="landing-page">
+        <div class="landing-page-left-section">
+            <p>
+                المنتجع المتكامل هو وجهة فاخرة تقدم تجربة استثنائية للضيوف، حيث تجمع بين الإقامة المريحة في غرف فندقية مجهزة بأحدث المرافق، والترفيه الرياضي في ملاعب الجولف ذات التصميمات العالمية، وتناول أشهى المأكولات والمشروبات في مطاعم ومقاهي متنوعة، مما يضمن للزوار قضاء وقت ممتع ومريح دون الحاجة لمغادرة المنتجع.
+            </p>
+        </div>
+        <div class="landing-page-image-container">
+            <video class="landing-page-video" autoplay muted loop>
+                <source src="فيديو قولف.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+    </div>
+    <div class="Trending-container">
+        <div class="trendinngHeader">
+            <h1>قسم الحجوزات</h1>
+            <button class="btn">عرض الكل</button>
+        </div>
+        <div class="trending-card">
+            <div class="card">
+                <img class="thumb" src="مطعم1.jpg" alt="مطعم1">
+                <div class="card-info">
+                    <div class="card-name">
+                        <h3>خمس جولات: إقامة كاملة لمدة خمس ليال في جناح فاخر، خمس جولات -18 حفرة، جولة واحدة مضمونة في ملعب "سي فيو" الشهير، جلسة تدريب رقمية مجانية.</h3>
+                    </div>
+                    <div class="header-links1">
+                        <a href="reservation page.html">حجز الان</a>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <img class="thumb" src="مطعم2.jpg" alt="مطعم2">
+                <div class="card-info">
+                    <div class="card-name">
+                        <h3>الجولة الثلاثية: إقامة لمدة ليلتين في غرفة مزدوجة مع وجبة الإفطار، ثلاث جولات -18 حفرة، تشمل جولة واحدة في ملعب "سي فيو" الشهير، تأجير مجاني للعربات، خصم 20% لمتجر المحترفين.</h3>
+                    </div>
+                    <div class="header-links1">
+                        <a href="reservation page.html">حجز الان</a>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <img class="thumb" src="مطعم3.webp" alt="مطعم3">
+                <div class="card-info">
+                    <div class="card-name">
+                        <h3>استراحة استجمام: إقامة لليلة واحدة مع وجبة إفطار كاملة، تناول العشاء في أي من مطاعم المنتجع، الوصول إلى الملاعب (تطبيق الرسوم ويستبعد ملعب "سي فيو")، تأجير نادي مجاني.</h3>
+                    </div>
+                    <div class="header-links1">
+                        <a href="reservation page.html">حجز الان</a>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <img class="thumb" src="مطعم4.jpg" alt="مطعم4">
+                <div class="card-info">
+                    <div class="card-name">
+                        <h3>خمس جولات: إقامة كاملة لمدة خمس ليال في جناح فاخر، خمس جولات -18 حفرة، جولة واحدة مضمونة في ملعب "سي فيو" الشهير، جلسة تدريب رقمية مجانية.</h3>
+                    </div>
+                    <div class="header-links1">
+                        <a href="reservation page.html">حجز الان</a>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <img class="thumb" src="مطعم5.jpg" alt="مطعم5">
+                <div class="card-info">
+                    <div class="card-name">
+                        <h3>الجولة الثلاثية: إقامة لمدة ليلتين في غرفة مزدوجة مع وجبة الإفطار، ثلاث جولات -18 حفرة، تشمل جولة واحدة في ملعب "سي فيو" الشهير، تأجير مجاني للعربات، خصم 20% لمتجر المحترفين.</h3>
+                    </div>
+                    <div class="header-links1">
+                        <a href="reservation page.html">حجز الان</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="Trending-container1">
+        <div class="trendinngHeader1">
+            <h1>قسم الحجوزات الإضافية</h1>
+            <button class="btn">عرض الكل</button>
+        </div>
+        <div class="trending-card1">
+            <div class="card1">
+                <img class="thumb1" src="مقاهي1.avif" alt="مقاهي1">
+                <div class="card1-info">
+                    <div class="card1-name">
+                        <h3>استراحة استجمام: إقامة لليلة واحدة مع وجبة إفطار كاملة، تناول العشاء في أي من مطاعم المنتجع، الوصول إلى الملاعب (تطبيق الرسوم ويستبعد ملعب "سي فيو")، تأجير نادي مجاني.</h3>
+                    </div>
+                    <div class="header-links1">
+                        <a href="reservation page.html">حجز الان</a>
+                    </div>
+                </div>
+            </div>
+            <div class="card1">
+                <img class="thumb1" src="مقاهي2.avif" alt="مقاهي2">
+                <div class="card1-info">
+                    <div class="card1-name">
+                        <h3>خمس جولات: إقامة كاملة لمدة خمس ليال في جناح فاخر، خمس جولات -18 حفرة، جولة واحدة مضمونة في ملعب "سي فيو" الشهير، جلسة تدريب رقمية مجانية.</h3>
+                    </div>
+                    <div class="header-links1">
+                        <a href="reservation page.html">حجز الان</a>
+                    </div>
+                </div>
+            </div>
+            <div class="card1">
+                <img class="thumb1" src="مقاهي3.jpg" alt="مقاهي3">
+                <div class="card1-info">
+                    <div class="card1-name">
+                        <h3>الجولة الثلاثية: إقامة لمدة ليلتين في غرفة مزدوجة مع وجبة الإفطار، ثلاث جولات -18 حفرة، تشمل جولة واحدة في ملعب "سي فيو" الشهير، تأجير مجاني للعربات، خصم 20% لمتجر المحترفين.</h3>
+                    </div>
+                    <div class="header-links1">
+                        <a href="reservation page.html">حجز الان</a>
+                    </div>
+                </div>
+            </div>
+            <div class="card1">
+                <img class="thumb1" src="مقاهي4.jpg" alt="مقاهي4">
+                <div class="card1-info">
+                    <div class="card1-name">
+                        <h3>استراحة استجمام: إقامة لليلة واحدة مع وجبة إفطار كاملة، تناول العشاء في أي من مطاعم المنتجع، الوصول إلى الملاعب (تطبيق الرسوم ويستبعد ملعب "سي فيو")، تأجير نادي مجاني.</h3>
+                    </div>
+                    <div class="header-links1">
+                        <a href="reservation page.html">حجز الان</a>
+                    </div>
+                </div>
+            </div>
+            <div class="card1">
+                <img class="thumb1" src="مقاهي5.jpg" alt="مقاهي5">
+                <div class="card1-info">
+                    <div class="card1-name">
+                        <h3>خمس جولات: إقامة كاملة لمدة خمس ليال في جناح فاخر، خمس جولات -18 حفرة، جولة واحدة مضمونة في ملعب "سي فيو" الشهير، جلسة تدريب رقمية مجانية.</h3>
+                    </div>
+                    <div class="header-links1">
+                        <a href="reservation page.html">حجز الان</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+        const increaseFontSizeButton = document.getElementById('increaseFontSize');
+        const decreaseFontSizeButton = document.getElementById('decreaseFontSize');
+        
+        increaseFontSizeButton.addEventListener('click', () => {
+            changeFontSize(2);
+        });
+        
+        decreaseFontSizeButton.addEventListener('click', () => {
+            changeFontSize(-2);
+        });
+        
+        function changeFontSize(amount) {
+            const currentFontSize = parseInt(window.getComputedStyle(document.body).fontSize);
+            const newFontSize = currentFontSize + amount;
+            document.body.style.fontSize = `${newFontSize}px`;
+        }
+    </script>
+</body>
+</html>
